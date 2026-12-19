@@ -13,18 +13,18 @@
 # limitations under the License.
 
 class Rustfs < Formula
-  VERSION = "1.0.7".freeze
+  VERSION = "1.1.0".freeze
   GITHUB_REPO = "rustfs/rustfs".freeze
   BINARIES = {
-    "macos-aarch64" => "4b8c7cf06c9b1c640bf48efdb92f0ab6857cac2836f591f3642c81d2d2f0813f",
-    "linux-aarch64-musl" => "e2c6d45105dd05df2f35547fbebfacf40dfba6ec4f8c31b86e30934faea79e76",
-    "linux-x86_64-musl" => "c90a40ba8cdc1468c71029a4d65fdd13449720183d3a8e00bc61ab09fcd448a5",
+    "macos-aarch64" => "952482d9a68feab924efd9e42ca6c7eecca3235c53f424a1b97a12c63662efb4",
+    "linux-aarch64-musl" => "5677ac0ffcfbdf25a43242194afbe9d0f5f36a3f9d834deb75f3571b60cde1c5",
+    "linux-x86_64-musl" => "13774255d281bd54e0b8d44c63dc9e6923b64fe347eedfd23a2177733a108018",
   }.freeze
 
   desc "High-performance distributed object storage written in Rust"
   homepage "https://rustfs.com"
   url "https://github.com/#{GITHUB_REPO}/archive/refs/tags/#{VERSION}.tar.gz"
-  sha256 "d1ffa465481d7541c10a2c5ea216ce6d69bc2853b36d981104d5595ada888408"
+  sha256 "056cb2dcdb2feb7ca166027da7d8293911d570b9336bcdcb1e56319da13f97c2"
   license "Apache-2.0"
 
   on_macos do
